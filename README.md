@@ -14,8 +14,10 @@ python3 -m http.server 4173
 
 ```
 index.html               markup
+pay.html                 bank transfer details (IBANs live here)
 assets/css/style.css     the whole design system
 assets/js/app.js         behaviour (no libraries)
+assets/js/pay.js         copy buttons on pay.html
 assets/img/logo.svg      brand logo
 assets/img/favicon.svg   favicon
 ```

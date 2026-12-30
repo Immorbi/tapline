@@ -880,3 +880,30 @@ input[type=range]:active::-webkit-slider-thumb{ transform:scale(1.18); }
   .qa-q[aria-expanded="true"] i{ transform:none; }
   .head-in{ transition:none; }
 }
+
+/* ── Bank transfer page (pay.html) ────────────────────────────── */
+.shell-pay{ max-width:820px; }
+.pay{ padding-block:clamp(28px, 5vw, 64px) 80px; }
+.pay h1{ font-size:clamp(34px, 5vw, 54px); text-wrap:balance; }
+.pay-sub{ margin-top:14px; color:var(--muted); max-width:52ch; }
+
+.banks{ display:grid; gap:16px; margin-top:36px; }
+.bank{
+  display:flex; align-items:center; justify-content:space-between; gap:20px 28px;
+  background:var(--white); border-radius:var(--r); box-shadow:var(--sh-1);
+  padding:26px 28px;
+}
+.bank h2{ font-size:22px; }
+/* Groups of four are spaced with margin, not characters, so a manual
+   selection still copies the IBAN without gaps. */
+.bank-iban{
+  margin-top:8px; white-space:nowrap;
+  color:var(--ink-2); font-size:18px; font-variant-numeric:tabular-nums;
+}
+.bank-iban span + span{ margin-left:.4em; }
+.bank-copy{ flex:none; min-width:176px; }
+
+@media (max-width:640px){
+  .bank{ flex-direction:column; align-items:stretch; padding:22px 20px; }
+  .bank-iban{ font-size:clamp(14px, 4.4vw, 17px); }
+}

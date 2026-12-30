@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bank transfer — Tapline</title>
+<meta name="description" content="Bank accounts for paying Tapline by transfer.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#F2F2F3">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+
+<header class="site-head">
+  <div class="shell shell-pay head-in">
+    <a class="brand" href="index.html" aria-label="Tapline home">
+      <img class="brand-logo" src="assets/img/logo.png" alt="Tapline" width="282" height="75" decoding="async">
+    </a>
+  </div>
+</header>
+
+<main class="pay" id="main">
+  <div class="shell shell-pay">
+    <h1>Pay by bank transfer</h1>
+    <p class="pay-sub">Choose a bank, copy the IBAN and paste it into your banking app.</p>
+
+    <!-- The IBAN appears twice per bank: grouped for reading, and whole in
+         data-iban for the copy button. Change both together. -->
+    <ul class="banks">
+      <li class="bank">
+        <div>
+          <h2>TBC Bank</h2>
+          <p class="bank-iban"><span>GE77</span><span>TB75</span><span>5114</span><span>5064</span><span>4000</span><span>12</span></p>
+        </div>
+        <button class="btn btn-blue bank-copy" type="button" data-iban="GE77TB7551145064400012" aria-label="Copy IBAN, TBC Bank">Copy IBAN</button>
+      </li>
+      <li class="bank">
+        <div>
+          <h2>Credo Bank</h2>
+          <p class="bank-iban"><span>GE13</span><span>CD03</span><span>6000</span><span>0070</span><span>7482</span><span>47</span></p>
+        </div>
+        <button class="btn btn-blue bank-copy" type="button" data-iban="GE13CD0360000070748247" aria-label="Copy IBAN, Credo Bank">Copy IBAN</button>
+      </li>
+      <li class="bank">
+        <div>
+          <h2>Bank of Georgia</h2>
+          <p class="bank-iban"><span>GE78</span><span>BG00</span><span>0000</span><span>0537</span><span>8955</span><span>43</span></p>
+        </div>
+        <button class="btn btn-blue bank-copy" type="button" data-iban="GE78BG0000000537895543" aria-label="Copy IBAN, Bank of Georgia">Copy IBAN</button>
+      </li>
+    </ul>
+    <p class="sr" id="copyStatus" role="status"></p>
+  </div>
+</main>
+
+<script src="assets/js/pay.js"></script>
+</body>
+</html>
